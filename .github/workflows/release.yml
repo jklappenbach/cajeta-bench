@@ -62,7 +62,7 @@ jobs:
       # Pin explicitly; omitting this inherits the reusable workflow's default.
       # 0.1.0 was authored and tested on v0.46.3. v0.53.1: 91 passed, 0
       # failed, 2 skipped, and every verify-fidelity case, 2026-11-08.
-      cajeta-version: v0.53.1
+      cajeta-version: v0.55.0
       # The cajeta-unit suite (run-tests.sh resolves dev.cajeta.unit itself:
       # sibling checkout, else $OLLA_HOME, else a sha256-verified Olla fetch)
       # and the verify-fidelity fixture tests.
