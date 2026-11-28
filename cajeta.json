@@ -15,7 +15,7 @@
 
     "details": {
         "name":               "dev.cajeta.bench",
-        "version":            "0.1.8",
+        "version":            "0.1.9",
         "description":        "cajeta-bench — benchmark harness: Benchmark contract, schema-v2 CSV rows, and the bench CLI",
         "license":            "Apache-2.0",
         "authors":            ["Julian Klappenbach"],
@@ -38,7 +38,7 @@
         // `cajeta build` does not resolve dev-dependencies today, so
         // run-tests.sh resolves the archive itself (checkout, store, Olla).
         "dev-dependencies": {
-            "dev.cajeta.unit": "0.3.6"
+            "dev.cajeta.unit": "0.3.7"
         },
 
         "repositories": [
